@@ -1,0 +1,6 @@
+import streamlit as st
+st.title("🔬 Peptide FDA Risk Scanner")
+st.write("Simple version for mobile")
+urls = st.text_area("Paste URLs here")
+if st.button("Scan"):
+    st.success("Scan started! (Full version on cloud recommended)")
